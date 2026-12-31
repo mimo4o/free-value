@@ -6,12 +6,17 @@
 
 ## 下載
 
-| 精選 | 這個精選的目的 | 它會給你 | 下載 |
-|---|---|---|---|
-| 1. 我的故事 | 讓剛認識你的人信任你 | 問5題，寫6則限動 | [下載ZIP](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-my-story.zip) |
-| 2. 你的機制 | 讓他看懂你的方案 | 問6題，寫6則限動 | [下載ZIP](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-how-i-coach.zip) |
-| 3. 學員成果 | 讓他相信你做得到 | 問6題，寫5則限動 | [下載ZIP](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-client-results.zip) |
-| 4. 常見問題 | 讓他把你當專家 | 問4題，寫5則限動 | [下載ZIP](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-faq.zip) |
+**1. [我的故事（下載ZIP）](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-my-story.zip)**<br>
+讓剛認識你的人信任你。它問你5題，寫出6則限動。
+
+**2. [你的機制（下載ZIP）](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-how-i-coach.zip)**<br>
+讓他看懂你的方案。它問你6題，寫出6則限動。
+
+**3. [學員成果（下載ZIP）](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-client-results.zip)**<br>
+讓他相信你做得到。它問你6題，寫出5則限動。
+
+**4. [常見問題（下載ZIP）](https://github.com/mimo4o/ig-highlight-skills/raw/main/zip/highlight-faq.zip)**<br>
+讓他把你當專家。它問你4題，寫出5則限動。
 
 ## 怎麼用
 
@@ -26,14 +31,12 @@
 
 這是「我的故事」的範例，教練是虛構的，他帶上班族減脂。
 
-| 第幾則 | 打在畫面上的字 | 放什麼 |
-|---|---|---|
-| 1 開場 | 6年前我還是上班族，每天外食，下班只想躺著。現在我專門帶上班族減脂 | 上班時期的合照 |
-| 2 遇過的困難 | 有一次爬3層樓梯，我要停下來休息。那年我才27歲 | 那時候的打卡或行事曆截圖 |
-| 3 關鍵決定 | 我報了一年健身房，去了兩個禮拜就沒去了。後來我只改一件事 | 對著鏡頭講的影片 |
-| 4 過程 | 我把每天吃的外食拍下來，拍了一個月才發現，問題出在我怎麼點餐 | 便當或超商的照片 |
-| 5 成果 | 半年少了9公斤，三餐還是外食 | 體重紀錄的截圖 |
-| 6 為什麼當教練 | 我爸也是坐辦公室的，我教他怎麼點便當，他是我的第一個學生。你也是三餐外食嗎？ | 對著鏡頭講的影片 |
+1. **開場**：6年前我還是上班族，每天外食，下班只想躺著。現在我專門帶上班族減脂。<br>放：上班時期的合照
+2. **遇過的困難**：有一次爬3層樓梯，我要停下來休息。那年我才27歲。<br>放：那時候的打卡或行事曆截圖
+3. **關鍵決定**：我報了一年健身房，去了兩個禮拜就沒去了。後來我只改一件事。<br>放：對著鏡頭講的影片
+4. **過程**：我把每天吃的外食拍下來，拍了一個月才發現，問題出在我怎麼點餐。<br>放：便當或超商的照片
+5. **成果**：半年少了9公斤，三餐還是外食。<br>放：體重紀錄的截圖
+6. **為什麼當教練**：我爸也是坐辦公室的，我教他怎麼點便當，他是我的第一個學生。你也是三餐外食嗎？<br>放：對著鏡頭講的影片
 
 ## 想要有人帶你做？
 
