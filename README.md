@@ -6,14 +6,7 @@
 
 陌生客戶點進你的主頁，5秒內要看得出來你可以怎麼幫他。精選動態只留這4個，一個精選用一個Skill，它會幫你把每一則限動要寫的字寫好。
 
-複製這段，貼給你的Claude：
-
-```text
-讀這個連結裡的4個Skill，先帶我寫「我的故事」精選，寫完再接著寫另外3個：
-https://github.com/mimo4o/free-value/tree/main/ig-highlights
-```
-
-[看4個Skill的說明和範例](https://github.com/mimo4o/free-value/blob/main/ig-highlights/README.md)
+[打開4個Skill](https://github.com/mimo4o/free-value/blob/main/ig-highlights/README.md)
 
 ---
 
