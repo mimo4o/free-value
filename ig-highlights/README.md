@@ -1,28 +1,37 @@
 # IG精選動態：4個Claude Skill
 
-給健身教練用的。你的影片有人看，但是陌生客戶點進你的主頁，看不出來你是做什麼的、你可以怎麼幫他，你就是在虧錢。
+給健身教練用的。你的影片有人看，但是陌生客戶點進你的主頁，看不出來你是做什麼的、你可以怎麼幫他，你根本就是在虧錢。
 
 精選動態只留這4個，一個精選用一個Skill。它會先問你幾個問題，再幫你把每一則限動要寫的字寫好，也會告訴你那一則要放哪一種照片或影片。
 
-## 下載
-
-**1. [我的故事（下載ZIP）](https://github.com/mimo4o/free-value/raw/main/ig-highlights/zip/highlight-my-story.zip)**<br>
-讓剛認識你的人信任你。它問你5題，寫出6則限動。
-
-**2. [你的機制（下載ZIP）](https://github.com/mimo4o/free-value/raw/main/ig-highlights/zip/highlight-how-i-coach.zip)**<br>
-讓他看懂你的方案。它問你6題，寫出6則限動。
-
-**3. [學員成果（下載ZIP）](https://github.com/mimo4o/free-value/raw/main/ig-highlights/zip/highlight-client-results.zip)**<br>
-讓他相信你做得到。它問你6題，寫出5則限動。
-
-**4. [常見問題（下載ZIP）](https://github.com/mimo4o/free-value/raw/main/ig-highlights/zip/highlight-faq.zip)**<br>
-讓他把你當專家。它問你4題，寫出5則限動。
-
 ## 怎麼用
 
-跟Claude說「幫我寫我的故事精選」，它就會開始問你。另外3個一樣，把名稱換掉就好。
+複製這段，貼給你的Claude：
 
-- 4個最好在同一個對話裡做完，因為你講過的事它就不會再問一次。
+```text
+讀這個連結裡的4個Skill，先帶我寫「我的故事」精選，寫完再接著寫另外3個：
+https://github.com/mimo4o/free-value/tree/main/ig-highlights
+```
+
+Claude會自己讀完，再一題一題問你。
+
+## 4個Skill
+
+**1. [我的故事](https://github.com/mimo4o/free-value/blob/main/ig-highlights/skills/highlight-my-story/SKILL.md)**<br>
+讓剛認識你的人信任你。它問你5題，寫出6則限動。
+
+**2. [你的機制](https://github.com/mimo4o/free-value/blob/main/ig-highlights/skills/highlight-how-i-coach/SKILL.md)**<br>
+讓他看懂你的方案。它問你6題，寫出6則限動。
+
+**3. [學員成果](https://github.com/mimo4o/free-value/blob/main/ig-highlights/skills/highlight-client-results/SKILL.md)**<br>
+讓他相信你做得到。它問你6題，寫出5則限動。
+
+**4. [常見問題](https://github.com/mimo4o/free-value/blob/main/ig-highlights/skills/highlight-faq/SKILL.md)**<br>
+讓他把你當專家。它問你4題，寫出5則限動。
+
+## 寫之前先知道
+
+- 4個在同一個對話裡做完，因為你講過的事它就不會再問一次。
 - 你有方案文件、學員的訊息、客戶私訊問過你的問題，直接貼給它，它會從裡面找答案。
 - 數字和成果它只用你講過的。你沒講的會標【待補】，最後列成清單給你。
 - 學員還沒同意的話，它會先幫你寫一段訊息去問他。
