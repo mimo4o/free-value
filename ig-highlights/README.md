@@ -571,5 +571,3 @@ https://github.com/mimo4o/free-value
 精選整理好之後，陌生客戶會開始私訊你。接下來怎麼聊、怎麼預約電話、怎麼讓他付款，我在 Lynd Scaling 陪健身教練一起做。適合已經在收費、想把月營收做到10萬以上的教練。
 
 [預約免費策略通話](https://calendly.com/mimolynd/free-training)
-
-[看其他免費資源](https://github.com/mimo4o/free-value/blob/main/README.md)
